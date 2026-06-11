@@ -1,0 +1,11 @@
+export type Celsius = number;
+export type Percent = number;
+export type Pascals = number;
+export type CubicMeters = number;
+export type CubicMetersPerHour = number;
+export type Liters = number;
+export type LitersPerHour = number;
+export type Watts = number;
+export type WattHours = number;
+export type ISODateTime = string;
+export type UUID = string;

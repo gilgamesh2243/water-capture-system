@@ -1,0 +1,23 @@
+{
+  "name": "water-capture-system",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/examples/run-estimate.ts",
+    "compare": "tsx src/examples/compare-scenarios.ts",
+    "simulate:day": "tsx src/examples/simulate-daily-profile.ts",
+    "optimize:window": "tsx src/examples/optimize-operating-window.ts",
+    "compare:systems": "tsx src/examples/compare-capture-systems.ts",
+    "score:systems": "tsx src/examples/score-capture-systems.ts",
+    "recommend:systems": "tsx src/examples/recommend-capture-systems.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^3.12.7",
+    "typescript": "^5.2.2",
+    "vitest": "^1.5.7"
+  }
+}
